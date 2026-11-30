@@ -1,0 +1,4 @@
+Google Colab notebook:
+https://colab.research.google.com/drive/1rHIHWxndiOTiNrokCDUJVeQcOckVp9Mr?usp=sharing
+
+Download the actual .ipynb from Colab (File > Download > Download .ipynb) and upload it into this folder.
